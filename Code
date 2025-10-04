@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INFINOCOE</title>
+  <style>
+    :root {
+      --navy: #071528;
+      --gold-gradient: linear-gradient(135deg,#d4af37 0%, #b8892b 100%);
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: var(--navy);
+      color: white;
+    }
+    header, main, section, footer {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header img { width: 48px; height: 48px; }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: rgba(255,255,255,0.8);
+    }
+    nav a:hover { color: white; }
+    h1, h2, h3, h4 { margin: 0; }
+    .gold-text {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .button {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-right: 0.5rem;
+    }
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,0.2);
+      color: white;
+    }
+    .btn-gold {
+      background: var(--gold-gradient);
+      color: black;
+      font-weight: bold;
+    }
+    .grid { display: grid; gap: 1rem; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 1rem;
+      border-radius: 10px;
+    }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.2);
+      text-align: center;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      padding: 2rem 1rem;
+    }
+    img.responsive { width: 100%; height: auto; border-radius: 8px; }
+
+    /* SCHWEBENDER BUTTON RECHTS OBEN */
+    .inficoe-button {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      background-color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      text-decoration: none;
+      z-index: 999;
+    }
+    .inficoe-button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 10px gold;
+    }
+    .inficoe-button svg text {
+      font-size: 12px;
+      fill: gold;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="https://via.placeholder.com/48" alt="INFINOCOE Logo">
+      <div>
+        <div style="font-weight:bold;">INFINOCOE</div>
+        <div style="font-size:12px;opacity:0.7;">Luxury Fashion & Lifestyle</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- SCHWEBENDER BUTTON -->
+  <a href="https://www.inficoe.de" target="_blank" class="inficoe-button">
+    <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <!-- Goldene 8 -->
+      <circle cx="50" cy="35" r="15" fill="gold"/>
+      <circle cx="50" cy="65" r="15" fill="gold"/>
+      <!-- Buchstaben INFINOCOE -->
+      <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" dy="4">INFINOCOE</text>
+    </svg>
+  </a>
+
+  <!-- HERO -->
+  <main class="grid grid-2" style="padding:2rem 1rem;align-items:center;">
+    <section>
+      <h1 class="gold-text" style="font-size:2.5rem;font-weight:bold;">INFINOCOE</h1>
+      <p style="margin-top:1rem;opacity:0.8;">Timeless elegance — modern silhouettes. Luxurious fabrics, sustainable couture.</p>
+      <div style="margin-top:1.5rem;">
+        <a href="#collection" class="button btn-outline">Explore Collection</a>
+        <a href="#lookbook" class="button btn-gold">View Lookbook</a>
+      </div>
+    </section>
+    <section>
+      <img src="https://via.placeholder.com/800x500" alt="Fashion Model" class="responsive">
+    </section>
+  </main>
+
+  <!-- COLLECTION -->
+  <section id="collection" style="padding:2rem 1rem;">
+    <h2 class="gold-text" style="font-size:2rem;">Latest Collection</h2>
+    <p style="opacity:0.7;margin-top:0.5rem;">Curated to impress. A selection of our favorite luxury pieces.</p>
+    <div class="grid grid-3" style="margin-top:1.5rem;">
+      <div class="card"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600" class="responsive"><h3>Silk Dress</h3><p>$375</p></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1614281782808-983a41e2d0f9?w=600" class="responsive"><h3>Wool Coat</h3><p>$480</p></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?w=600" class="responsive"><h3>Tailored Suit</h3><p>$650</p></div>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section id="lookbook" style="padding:2rem 1rem;">
+    <h2 class="gold-text" style="font-size:2rem;">Lookbook</h2>
+    <p style="opacity:0.7;margin-top:0.5rem;">Mood, styling and the aesthetic worlds of INFINOCOE.</p>
+    <div class="grid grid-2" style="margin-top:1.5rem;">
+      <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=600" class="responsive">
+      <img src="https://images.unsplash.com/photo-1520962918287-7448c2878f65?w=600" class="responsive">
+      <img src="https://images.unsplash.com/photo-1612817159949-6fffb3f0bbac?w=600" class="responsive">
+      <img src="https://images.unsplash.com/photo-1545912452-74dfcbf7dbed?w=600" class="responsive">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="padding:2rem 1rem;">
+    <h3 class="gold-text" style="font-size:1.5rem;">Our Story</h3>
+    <p style="margin-top:1rem;opacity:0.8;">INFINOCOE stands for eternal quality: exclusive fabrics, precise craftsmanship and designs made to last. Our collections are produced responsibly — limited editions, crafted with attention to detail.</p>
+    <ul style="margin-top:1rem;opacity:0.8;">
+      <li>• Limited Editions</li>
+      <li>• Premium Materials</li>
+      <li>• Sustainable Production</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding:2rem 1rem;">
+    <h3 class="gold-text" style="font-size:1.5rem;">Contact</h3>
+    <p style="margin-top:1rem;opacity:0.8;">
+      For wholesale inquiries and collaborations: 
+      <a href="mailto:davidevers1900@gmail.com" style="color:white; text-decoration:underline;">davidevers1900@gmail.com</a>
+    </p>
+    <div style="margin-top:1rem;">
+      <a href="https://instagram.com/David.evr09" target="_blank" class="button btn-outline">Instagram</a>
+      <a href="#" class="button btn-outline">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>© 2025 INFINOCOE — All rights reserved.</div>
+    <div>Designed for luxury • Crafted with care</div>
+  </footer>
+</body>
+</html>
